@@ -1,0 +1,450 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"Project-Id-Version: Naturo Lite\n"
+"POT-Creation-Date: 2023-01-04 19:19+0530\n"
+"PO-Revision-Date: 2021-01-13 12:01+0530\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.4.3\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-WPHeader: style.css\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.min.js\n"
+
+#: 404.php:14
+msgid "404 Not Found"
+msgstr ""
+
+#: 404.php:17
+msgid ""
+"Looks like you have taken a wrong turn..... Don't worry... it happens to the "
+"best of us."
+msgstr ""
+
+#: archive.php:32 category.php:32 index.php:35 index.php:84 search.php:27
+msgid "Back"
+msgstr ""
+
+#: archive.php:33 category.php:33 index.php:36 index.php:85 search.php:28
+msgid "Onward"
+msgstr ""
+
+#: category.php:19
+msgid "Category: "
+msgstr ""
+
+#. translators: 1: number of comments, 2: post title
+#: comments.php:30
+#, php-format
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:38
+msgid "Comment navigation"
+msgstr ""
+
+#: comments.php:39
+msgid "&larr; Older Comments"
+msgstr ""
+
+#: comments.php:40
+msgid "Newer Comments &rarr;"
+msgstr ""
+
+#: comments.php:58
+msgid "Comments are closed."
+msgstr ""
+
+#: content-page.php:18 content-single.php:33 content.php:31 image.php:55
+msgid "Pages:"
+msgstr ""
+
+#: content-page.php:23 content-single.php:45 image.php:30 image.php:61
+#: inc/template-tags.php:67
+msgid "Edit"
+msgstr ""
+
+#: content.php:16
+msgid ", "
+msgstr ""
+
+#: content.php:24
+msgid "Read More &raquo;"
+msgstr ""
+
+#: content.php:28
+msgid "Continue reading <span class=\"meta-nav\">&rarr;</span>"
+msgstr ""
+
+#: footer.php:14 inc/customizer.php:296
+msgid "About Us"
+msgstr ""
+
+#: footer.php:18 inc/customizer.php:307
+msgid ""
+"Sed suscipit mauris nec mauris vulputate, a posuere libero congue. Nam "
+"laoreet elit eu erat pulvinar, et efficitur nibh euismod.Nam metus lorem, "
+"hendrerit quis ante eget, lobortis elementum neque. Aliquam in ullamcorper "
+"quam. Integer euismod ligula in mauris vehic."
+msgstr ""
+
+#: footer.php:24
+msgid "Recent Posts"
+msgstr ""
+
+#: footer.php:38
+msgid "Contact Info"
+msgstr ""
+
+#: footer.php:40 inc/customizer.php:325
+msgid "100 King St, Melbourne PIC 4000, Australia"
+msgstr ""
+
+#: footer.php:43
+msgid "Phone:"
+msgstr ""
+
+#: footer.php:44 inc/customizer.php:337
+msgid "+123 456 7890"
+msgstr ""
+
+#: footer.php:45
+msgid "Email:"
+msgstr ""
+
+#: functions.php:56
+msgid "Primary Menu"
+msgstr ""
+
+#: functions.php:70
+msgid "Blog Sidebar"
+msgstr ""
+
+#: functions.php:71
+msgid "Appears on blog page sidebar"
+msgstr ""
+
+#: functions.php:90
+msgctxt "Roboto:on or off"
+msgid "on"
+msgstr ""
+
+#: header.php:47
+msgid "Menu"
+msgstr ""
+
+#: header.php:96 header.php:199
+msgid "We Create WordPress Theme"
+msgstr ""
+
+#: header.php:97 header.php:200 inc/customizer.php:135 inc/customizer.php:177
+msgid ""
+"We are a group of experienced designers and developers. We set new standards "
+"in user experience & make future happen."
+msgstr ""
+
+#: header.php:122 header.php:135 header.php:225 header.php:238
+msgid "Read More"
+msgstr ""
+
+#: header.php:133 header.php:236
+msgid "Page Title"
+msgstr ""
+
+#: header.php:134 header.php:237
+msgid ""
+"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas imperdiet "
+"ex at mauris varius interdum. Fusce mattis gravida libero, nec sollicitudin "
+"ad ti ku."
+msgstr ""
+
+#: image.php:34
+msgid "<span class=\"meta-nav\">&larr;</span> Previous"
+msgstr ""
+
+#: image.php:35
+msgid "Next <span class=\"meta-nav\">&rarr;</span>"
+msgstr ""
+
+#: inc/customizer.php:50
+msgid "Color Scheme"
+msgstr ""
+
+#: inc/customizer.php:51
+msgid "More color options in PRO Version."
+msgstr ""
+
+#: inc/customizer.php:59
+msgid "Homepage Boxes"
+msgstr ""
+
+#: inc/customizer.php:70
+msgid "Select page for box one:"
+msgstr ""
+
+#: inc/customizer.php:80
+msgid "Select page for box two:"
+msgstr ""
+
+#: inc/customizer.php:90
+msgid "Select page for box three:"
+msgstr ""
+
+#: inc/customizer.php:100
+msgid "Select page for box four:"
+msgstr ""
+
+#: inc/customizer.php:106
+msgid "Slider Settings"
+msgstr ""
+
+#: inc/customizer.php:119
+msgid "Slide Image 1 (1400x544)"
+msgstr ""
+
+#: inc/customizer.php:126
+msgid "We Create Wordpress Theme"
+msgstr ""
+
+#: inc/customizer.php:130
+msgid "Slide title 1"
+msgstr ""
+
+#: inc/customizer.php:139
+msgid "Slider description  1"
+msgstr ""
+
+#: inc/customizer.php:151
+msgid "Slide link 1"
+msgstr ""
+
+#: inc/customizer.php:161
+msgid "Slide image 2"
+msgstr ""
+
+#: inc/customizer.php:168
+msgid "We Create Wordpress Responsive Theme"
+msgstr ""
+
+#: inc/customizer.php:172
+msgid "Slide title 2"
+msgstr ""
+
+#: inc/customizer.php:181
+msgid "Slide description 2"
+msgstr ""
+
+#: inc/customizer.php:192
+msgid "Slide link 2"
+msgstr ""
+
+#: inc/customizer.php:202
+msgid "Slide Image 3"
+msgstr ""
+
+#: inc/customizer.php:212
+msgid "Slide title 3"
+msgstr ""
+
+#: inc/customizer.php:220
+msgid "Slide Description 3"
+msgstr ""
+
+#: inc/customizer.php:231
+msgid "Slide link 3"
+msgstr ""
+
+#: inc/customizer.php:236
+msgid "Social Settings"
+msgstr ""
+
+#: inc/customizer.php:237
+msgid "Add social icons link here. More icon available in PRO Version."
+msgstr ""
+
+#: inc/customizer.php:246
+msgid "Add facebook link here"
+msgstr ""
+
+#: inc/customizer.php:256
+msgid "Add twitter link here"
+msgstr ""
+
+#: inc/customizer.php:265
+msgid "Add instagram link here"
+msgstr ""
+
+#: inc/customizer.php:274
+msgid "Add linkedin link here"
+msgstr ""
+
+#: inc/customizer.php:279
+msgid "Footer Area"
+msgstr ""
+
+#: inc/customizer.php:281
+msgid "Add footer copyright text"
+msgstr ""
+
+#: inc/customizer.php:290
+msgid ""
+"To modify footer copyright notice without changing your themes code, please "
+"upgrade to pro."
+msgstr ""
+
+#: inc/customizer.php:301
+msgid "Add about title here"
+msgstr ""
+
+#: inc/customizer.php:311
+msgid "Add about description for footer"
+msgstr ""
+
+#: inc/customizer.php:319
+msgid "Contact Details"
+msgstr ""
+
+#: inc/customizer.php:320
+msgid "Add you contact details here"
+msgstr ""
+
+#: inc/customizer.php:330
+msgid "Add contact address here"
+msgstr ""
+
+#: inc/customizer.php:341
+msgid "Add contact number here."
+msgstr ""
+
+#: inc/customizer.php:351
+msgid "Add you email here"
+msgstr ""
+
+#: inc/customizer.php:359
+msgid "Documentation &amp; Support"
+msgstr ""
+
+#: inc/template-tags.php:33
+msgid "Post navigation"
+msgstr ""
+
+#: inc/template-tags.php:37
+msgctxt "Previous post link"
+msgid "&larr;"
+msgstr ""
+
+#: inc/template-tags.php:38
+msgctxt "Next post link"
+msgid "&rarr;"
+msgstr ""
+
+#: inc/template-tags.php:43
+msgid "<span class=\"meta-nav\">&larr;</span> Older posts"
+msgstr ""
+
+#: inc/template-tags.php:47
+msgid "Newer posts <span class=\"meta-nav\">&rarr;</span>"
+msgstr ""
+
+#: inc/template-tags.php:67
+msgid "Pingback:"
+msgstr ""
+
+#: inc/template-tags.php:89
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: inc/template-tags.php:186
+msgctxt "Used before publish date."
+msgid "<span class=\"screen-reader-text\">Posted on</span>"
+msgstr ""
+
+#: index.php:57
+msgid "Latest Posts"
+msgstr ""
+
+#: index.php:76
+msgid "Read more &raquo;"
+msgstr ""
+
+#: no-results.php:11
+msgid "Nothing Found"
+msgstr ""
+
+#: no-results.php:15
+msgid "Ready to publish your first post? Get started here."
+msgstr ""
+
+#: no-results.php:17
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+
+#: no-results.php:20
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+
+#. translators: %s: search term
+#: search.php:18
+#, php-format
+msgid "Search Results for: %s"
+msgstr ""
+
+#: searchform.php:11
+msgctxt "placeholder"
+msgid "Search..."
+msgstr ""
+
+#: searchform.php:13
+msgctxt "submit button"
+msgid "Search"
+msgstr ""
+
+#: sidebar.php:10
+msgid "Archives"
+msgstr ""
+
+#: sidebar.php:16
+msgid "Meta"
+msgstr ""
+
+#. Theme Name of the plugin/theme
+msgid "Naturo Lite"
+msgstr ""
+
+#. Theme URI of the plugin/theme
+msgid "https://www.sktthemes.org/shop/naturo_lite/"
+msgstr ""
+
+#. Description of the plugin/theme
+msgid ""
+"SKT  Naturo clean, minimal, simple and adaptable responsive multipurpose "
+"WordPress theme which can be used for business, corporate, industries, "
+"personal and blogging purposes as well as photography studios. Compatible "
+"with nextgen gallery, WooCommerce and Contact Form 7 it can be used as an E-"
+"Commerce as well. Demo Link: https://sktthemesdemo.net/naturo/"
+msgstr ""
+
+#. Author of the plugin/theme
+msgid "SKT Themes"
+msgstr ""
+
+#. Author URI of the plugin/theme
+msgid "https://www.sktthemes.org"
+msgstr ""
